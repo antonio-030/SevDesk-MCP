@@ -1,0 +1,7 @@
+services:
+  sevdesk-mcp:
+    build: .
+    stdin_open: true
+    environment:
+      - SEVDESK_API_KEY=${SEVDESK_API_KEY}
+      - LOG_LEVEL=${LOG_LEVEL:-info}
