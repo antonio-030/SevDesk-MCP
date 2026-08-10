@@ -3,6 +3,7 @@ import type { ModelReference, SevDeskBaseObject } from './common.js';
 export interface SevDeskContact extends SevDeskBaseObject {
   readonly objectName: 'Contact';
   readonly customerNumber: string | null;
+  readonly name: string | null;
   readonly surename: string;
   readonly familyname: string;
   readonly titel: string | null;

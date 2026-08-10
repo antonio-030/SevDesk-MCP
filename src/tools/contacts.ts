@@ -255,7 +255,7 @@ function formatContact(
 ): Record<string, string | number | null | undefined> {
   return {
     id: c.id,
-    name: [c.surename, c.familyname].filter(Boolean).join(' '),
+    name: c.name?.trim() || [c.surename, c.familyname].filter(Boolean).join(' '),
     customerNumber: c.customerNumber,
     category: c.category?.id ?? null,
     description: c.description,
